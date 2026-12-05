@@ -25,4 +25,4 @@
 	#   https://github.com/931122/rk_syno_kernel.git
 	# and point the submodule back at the upstream commit, e.g.
 	#   git update-index --cacheinfo 160000,c6d327b94e694c8d380618d0831c30d92f20a5f4,linux-5.10.x
-	url = https://github.com/EasongChung/rk_syno_kernel.git
+	url = https://github.com/duybnd/rk_syno_kernel_easong.git
